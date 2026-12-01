@@ -5,6 +5,15 @@
 - **Don't churn lines to satisfy line length.** Line length is enforced almost nowhere in my codebases (some Python libraries excepted), so a long new line is fine. Never reflow or re-wrap existing lines to make room for an edit or to tidy up. Where a limit is genuinely enforced, break only the offending line, even if that leaves some very short lines, rather than touching neighboring lines to make it look even.
 - **Never hard-wrap prose in Markdown files.** Hard wraps often break syntax highlighting. Write each paragraph or list item as one line. Wrap only where a line break is meaningful, e.g. inside a code block.
 
+## Writing style: Oxford comma
+
+Always use the Oxford (serial) comma: in any list of three or more items, put a comma before the final "and," "or," or "nor."
+
+- Correct: "red, white, and blue"
+- Incorrect: "red, white and blue"
+
+This applies to everything you write for me: chat replies, documentation, READMEs, code comments, docstrings, commit messages, PR descriptions, and any other prose. When you edit text I've written, add a missing Oxford comma to any sentence you're already changing. Don't change quoted material, user-facing strings in code, test fixtures, or data whose exact text matters unless I ask. If a project's own style guide requires something different, follow the project's guide for that project's files.
+
 ## Python environments
 
 - **NEVER create a Python environment without asking me first.** This
