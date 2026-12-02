@@ -96,7 +96,11 @@ and trailers don't count). If it takes more, the extra belongs somewhere else.
   If a number rests on an assumption with no citation, leave it out or say plainly that
   it is provisional and where it's tracked.
 - **No development history.** Not "second review round", not what an earlier version of
-  the change did, not which commits got squashed into this one.
+  the change did, not which commits got squashed into this one. Not where the change came
+  from (a review, a finding, a round), not a comparison with another commit, and no hash
+  of a commit on the same unmerged branch — those go stale at the next rebase. Test: would
+  the sentence still be true and useful to someone reading this commit alone, a year from
+  now? Provenance belongs in the hand-off, not the log.
 
 Cover: what changed and why; deliberate divergences from a reference implementation or an
 upstream convention; anything a future bisect would need. State verification status
