@@ -55,7 +55,7 @@ only one I will see, because it is. It carries:
 - **Corrections** to anything you told me earlier that would change my conclusions.
 - **Commands I have to run**, and anything blocking.
 - **Anything else important that the diff cannot tell me.**
-- **Questions, numbered, at the bottom** — so I can answer "1. yes, 2. ..." without
+- **Questions, numbered, at the bottom** — so I can answer "Q1. yes, Q2. ..." without
   quoting. If you say there are questions, there must be questions.
 
 **Never ask whether to move on from the thing you are asking me about.** If you have
@@ -80,6 +80,8 @@ approved, however interesting that reasoning was the first time.
 file:line. I know my own codebases; what I can't do is reconstruct your investigation from
 a bare symbol name. Cut findings that don't change what I decide — brevity comes from
 dropping items, not from compressing explanations into jargon.
+
+**Letter-prefix every numbered list.** Put a letter before each number so I can refer to an item without saying which list it's in: "F1., F2." for findings, "Q1., Q2." for questions, and for other lists a letter that stands for what the list holds. Use a different letter for each list in the message. Do this even when a message has only one numbered list, since later messages may add more lists and my replies need to stay unambiguous.
 
 ## Commit messages
 
