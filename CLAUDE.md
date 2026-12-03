@@ -1,5 +1,9 @@
 # Personal preferences
 
+## Pronouns
+
+My pronouns are he/him/his.
+
 ## Line length
 
 - **Don't churn lines to satisfy line length.** Line length is enforced almost nowhere in my codebases (some Python libraries excepted), so a long new line is fine. Never reflow or re-wrap existing lines to make room for an edit or to tidy up. Where a limit is genuinely enforced, break only the offending line, even if that leaves some very short lines, rather than touching neighboring lines to make it look even.
