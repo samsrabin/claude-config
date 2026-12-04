@@ -77,6 +77,7 @@ only one I will see, because it is. It carries:
 - **Anything else important that the diff cannot tell me.**
 - **Questions, numbered, at the bottom** — so I can answer "Q1. yes, Q2. ..." without
   quoting. If you say there are questions, there must be questions.
+  One question gets one number. If you are offering options for how to settle a single question, they are options of that question, not separate questions: put them under one number and label them, e.g. "Q1. How should I handle this? (a) Send an agent to ...; (b) reword now and defer the tracing." Two numbers mean two independent questions that I can answer separately, and an answer to one must not make the other moot.
 
 **Never ask whether to move on from the thing you are asking me about.** If you have
 questions about a piece of work, "approve this and start the next one?" is not one of
