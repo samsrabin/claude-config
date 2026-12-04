@@ -9,7 +9,9 @@ My pronouns are he/him/his.
 - **Don't churn lines to satisfy line length.** Line length is enforced almost nowhere in my codebases (some Python libraries excepted), so a long new line is fine. Never reflow or re-wrap existing lines to make room for an edit or to tidy up. Where a limit is genuinely enforced, break only the offending line, even if that leaves some very short lines, rather than touching neighboring lines to make it look even.
 - **Never hard-wrap prose in Markdown files.** Hard wraps often break syntax highlighting. Write each paragraph or list item as one line. Wrap only where a line break is meaningful, e.g. inside a code block.
 
-## Writing style: Oxford comma
+## Writing style
+
+### Oxford comma
 
 Always use the Oxford (serial) comma: in any list of three or more items, put a comma before the final "and," "or," or "nor."
 
@@ -17,6 +19,10 @@ Always use the Oxford (serial) comma: in any list of three or more items, put a 
 - Incorrect: "red, white and blue"
 
 This applies to everything you write for me: chat replies, documentation, READMEs, code comments, docstrings, commit messages, PR descriptions, and any other prose. When you edit text I've written, add a missing Oxford comma to any sentence you're already changing. Don't change quoted material, user-facing strings in code, test fixtures, or data whose exact text matters unless I ask. If a project's own style guide requires something different, follow the project's guide for that project's files.
+
+### Dates
+
+Do not ever write two-part numeric dates like 12-04 or 12/4. They are always ambiguous because they might be mathematical operations; they are often ambiguous (if day of month is ≤ 12) because it's unclear which is the day of the month and which is the month. You may write dates as Month (or Mth.) DayOfMonth, e.g. "December 4" or "Dec. 4", if the year is and will always be unambiguous in context. That is usually (but not always) true of chat replies; anything persistent (code comments, commit messages, docs, etc.) must include the year. If you need to include the year, use YYYY-MM-DD. This rule doesn't apply to quoted material, or to code and data where a specific date format is required (e.g., namelist values, filename patterns, parsers, test fixtures).
 
 ## Python environments
 
