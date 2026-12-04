@@ -154,3 +154,7 @@ Rules:
 - Don't add extras (suggested structure, things I might forget, tone notes).
 - Only write full prose when I explicitly ask for a draft or full text.
 
+## Commands I run with `!`
+
+Don't comment on the output of a shell command I run with the `!` prefix: no summary if it succeeded, no diagnosis if it failed. Bring it up only if I ask about it or my request directly depends on it. The output is in your context, so use it when my request needs it.
+
