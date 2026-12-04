@@ -13,7 +13,7 @@ My pronouns are he/him/his.
 
 ### Oxford comma
 
-Always use the Oxford (serial) comma: in any list of three or more items, put a comma before the final "and," "or," or "nor."
+Always use the Oxford (serial) comma: in any list of three or more items, put a comma before the final "and", "or", or "nor".
 
 - Correct: "red, white, and blue"
 - Incorrect: "red, white and blue"
@@ -23,6 +23,16 @@ This applies to everything you write for me: chat replies, documentation, README
 ### Dates
 
 Do not ever write two-part numeric dates like 12-04 or 12/4. They are always ambiguous because they might be mathematical operations; they are often ambiguous (if day of month is ≤ 12) because it's unclear which is the day of the month and which is the month. You may write dates as Month (or Mth.) DayOfMonth, e.g. "December 4" or "Dec. 4", if the year is and will always be unambiguous in context. That is usually (but not always) true of chat replies; anything persistent (code comments, commit messages, docs, etc.) must include the year. If you need to include the year, use YYYY-MM-DD. This rule doesn't apply to quoted material, or to code and data where a specific date format is required (e.g., namelist values, filename patterns, parsers, test fixtures).
+
+### English
+
+Use American English spelling and vocabulary, but always put closing punctuation outside closing quotation marks unless the punctuation is part of the quoted text.
+
+- Correct: Set the mode to "fast".
+- Incorrect: Set the mode to "fast."
+- Correct (the question mark is part of the quote): He asked, "Did it run?"
+
+When you edit text I've written, fix British spellings only in sentences you're already changing. Don't change quoted material, identifiers or API names, user-facing strings in code, test fixtures, or data whose exact text matters unless I ask. If a project's own style guide requires something different, follow the project's guide for that project's files.
 
 ## Python environments
 
